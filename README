@@ -1,0 +1,24 @@
+# CybersecurityChatbot
+
+A small WPF application (.NET 8) that provides concise cybersecurity guidance through keyword recognition, sentiment-aware replies, and a simple memory store for personalization. Designed for demos and learning about basic chatbot architecture in a desktop app.
+
+## Features
+
+- Keyword-based responses for common cybersecurity topics (password, phishing, privacy, scam, malware)
+- Sentiment detection with empathetic openers
+- Memory for storing user name and favourite topic to personalise replies
+- Plays a startup greeting audio file (`greeting.wav`) from the output directory
+- Minimal, dark-themed WPF UI
+
+## Requirements
+
+- Visual Studio 2022 or newer
+- .NET 8 SDK
+
+## Getting started
+
+1. Open the solution in Visual Studio 2022.
+2. Ensure `greeting.wav` is placed in the project and set its Properties -> `Copy to Output Directory` = `Copy always` (or copy the file into `bin/Debug/net8.0-windows`).
+3. Build and run the project.
+
+Command-line (dotnet):
